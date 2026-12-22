@@ -152,7 +152,7 @@ box-shadow: 0 35px 55px rgba(0,0,0,0.1);
 {
     position: relative;
     background: #fff;
-    padding: 10px 25px 15px 25px;
+    padding: 10px 25px 15xpx 25px;
 }
 .about
 {
@@ -189,7 +189,7 @@ p
 {
     text-transform: uppercase;
     color: #848c90;
-    font-weight: 600;   
+    font-weight: 600;
 }
 .about .box .text h4
 {
